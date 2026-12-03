@@ -7,12 +7,11 @@ vendor/ :  contient les dépendances installées par Composer. Elles peuvent êt
 
 Exercice 2 : 
 
-La route / affiche la vue welcome :  (  Route::get('/', function () {
-    return view('welcome');)
+La route / affiche la vue welcome 
 
  DB_CONNECTION
 La valeur est sqlite.
 
  Nombre de migrations : 3 migrations
 
-Champs Fillable de User.php : le nom n email et mot de passe (#[Fillable(['name', 'email', 'password'])])
+Champs Fillable de User.php : name , email et passeword

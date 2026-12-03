@@ -7,7 +7,10 @@ vendor/ :  contient les dépendances installées par Composer. Elles peuvent êt
 
 Exercice 2 : 
 
-La route / affiche la vue welcome 
+La route : Route::get('/', function () {
+    return view('welcome');
+}) 
+ affiche la vue welcome 
 
  DB_CONNECTION
 La valeur est sqlite.
@@ -15,3 +18,6 @@ La valeur est sqlite.
  Nombre de migrations : 3 migrations
 
 Champs Fillable de User.php : name , email et passeword
+
+exercice 3 : 
+question 2 : On obtient une erreur 404 Not Found parce que l'adresse /helo ne correspond à aucune route définie dans le fichier routes/web.php 

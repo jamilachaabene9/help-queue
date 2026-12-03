@@ -24,3 +24,6 @@ question 2 : On obtient une erreur 404 Not Found parce que l'adresse /helo ne co
 
 exercice 4:
 question 3  : La deuxième adresse ne fonctionne pas parce que la route /hello/{name} accepte un seul paramètre après /hello. L'adresse /hello/a/b contient deux segments.
+
+exercice 5: 
+question 4: j'ai vu que que Blade affiche le contenu comme du texte échappé donc Le contenu transmis dans {{ }} est échappé par Blade. Les balises HTML saisies par l'utilisateur ne sont donc pas exécutées comme du code HTML. Cela permet notamment de limiter les risques d'injection HTML

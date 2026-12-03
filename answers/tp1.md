@@ -21,3 +21,6 @@ Champs Fillable de User.php : name , email et passeword
 
 exercice 3 : 
 question 2 : On obtient une erreur 404 Not Found parce que l'adresse /helo ne correspond à aucune route définie dans le fichier routes/web.php 
+
+exercice 4:
+question 3  : La deuxième adresse ne fonctionne pas parce que la route /hello/{name} accepte un seul paramètre après /hello. L'adresse /hello/a/b contient deux segments.

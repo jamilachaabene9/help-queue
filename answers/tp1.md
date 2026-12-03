@@ -1,19 +1,18 @@
-TP n°1 — Premiers pas avec Laravel
+TP n°1 
+exercice 1 : 
+ Question 1 :
+.env : contient des informations de configuration propres à l'environnement local, qui peuvent inclure des mots de passe et des  cléssecrètes.
 
-Exercice 2 : Découverte du projet
+vendor/ :  contient les dépendances installées par Composer. Elles peuvent être réinstallées à partir de composer.json et composer.lock. 
 
-Question 1 : Route d'accueil
+Exercice 2 : 
 
-La route / affiche la vue welcome.
+La route / affiche la vue welcome :  (  Route::get('/', function () {
+    return view('welcome');)
 
-Question 2 : DB_CONNECTION
-
+ DB_CONNECTION
 La valeur est sqlite.
 
-Question 3 : Nombre de migrations
+ Nombre de migrations : 3 migrations
 
-À compléter.
-
-Question 4 : Champs Fillable de User.php
-
-À compléter.
+Champs Fillable de User.php : le nom n email et mot de passe (#[Fillable(['name', 'email', 'password'])])
